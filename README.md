@@ -81,9 +81,9 @@ Containerization, reverse proxy, application deployment, environment management,
 
 ### Testing and Developer Tools
 
-<img src="https://skillicons.dev/icons?i=jest,mocha,postman,slack&theme=dark" alt="Jest, Mocha, Postman, Slack" />
+<img src="https://skillicons.dev/icons?i=mocha,postman,slack&theme=dark" alt="Mocha, Postman, Slack" />
 
-`Jest` `Mocha` `Postman` `Insomnia` `Winston` `Slack` `Git` `GitHub`
+`Mocha` `Postman` `Insomnia` `Winston` `Slack` `Git` `GitHub`
 
 Unit testing, integration testing, API testing, logging.
 
