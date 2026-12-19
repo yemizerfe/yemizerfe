@@ -1,12 +1,14 @@
 <div align="center">
 
-# Yemisrach Zerfe
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,50:1D4ED8,100:22D3EE&height=200&section=header&text=Yemisrach%20Zerfe&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=Backend%20Software%20Engineer&descAlignY=58&descSize=20&animation=fadeIn" width="100%" alt="Yemisrach Zerfe - Backend Software Engineer" />
 
-**Backend Software Engineer · Secure APIs · Databases · Distributed Systems**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=22D3EE&center=true&vCenter=true&width=650&lines=Backend+Software+Engineer;API+%26+Database+Engineering;Building+Scalable+Systems;AI-Powered+Business+Solutions;Secure+Software+Architecture;Always+Learning+%26+Building" alt="Typing animation" />
 
-Debre Markos, Ethiopia
-
-[Portfolio](https://yemisrach-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/yemisrach-zerfe-14884a360) · [Email](mailto:yemisrachzerfe021@gmail.com)
+<p>
+  <a href="https://yemisrach-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0A192F?style=for-the-badge&logo=vercel&logoColor=22D3EE" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/yemisrach-zerfe-14884a360"><img src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:yemisrachzerfe021@gmail.com"><img src="https://img.shields.io/badge/Email-22D3EE?style=for-the-badge&logo=gmail&logoColor=0A192F" alt="Email" /></a>
+</p>
 
 </div>
 
@@ -14,90 +16,205 @@ Debre Markos, Ethiopia
 
 ## About Me
 
-I am a final-year Software Engineering student at Debre Markos University. I build complete web applications end to end: data modelling, authentication, REST APIs, tests and deployment.
+I am a **Backend Software Engineer** focused on designing and building secure, scalable, reliable and maintainable backend systems.
 
-My main focus is backend software engineering, secure API development, database engineering, system design, distributed systems and scalable backend architecture. I care about clean code, clear documentation, automated checks and reliable releases.
+I have hands-on experience building RESTful APIs, relational and NoSQL databases, authentication systems, real-time applications, business integrations, e-commerce platforms and AI-powered business solutions. I enjoy understanding how complex systems work, solving challenging engineering problems and turning business requirements into reliable software.
 
-- Based in Ethiopia, open to remote and on-site roles
-- Open to backend and full-stack opportunities
-- Open to collaboration on real-world products and open-source projects
+My primary focus is backend engineering, database architecture, system design, security and scalable application development. I also have frontend experience, so I understand the full software development lifecycle.
+
+- **Location:** Addis Ababa, Ethiopia. Open to remote and on-site roles.
+- **Experience:** Backend Software Engineer Intern at **ERP Solutions PLC** (March - May 2026) and independent product work.
+- **Education:** BSc Software Engineering, Debre Markos University. CGPA 3.99/4.00. Graduation 2026.
+- **Open to:** Backend engineering roles, freelance projects and collaboration on real-world products.
 
 ---
 
-## Technical Skills
+## Tech Stack
 
-**Core stack**
+### Languages
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=fff)
-![Express.js](https://img.shields.io/badge/Express.js-000000?logo=express&logoColor=fff)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=fff)
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=000)
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=next.js&logoColor=fff)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=fff)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=fff)
-![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=fff)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=fff)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=fff)
+<img src="https://skillicons.dev/icons?i=js,ts,python,go,html,css&theme=dark" alt="JavaScript, TypeScript, Python, Go, HTML5, CSS3" />
 
-| Category | Technologies |
-| --- | --- |
-| Programming Languages | JavaScript, TypeScript, Python, SQL, HTML5, CSS3 |
-| Backend Development | Node.js, Express.js, FastAPI, REST APIs, GraphQL, gRPC, WebSockets, Socket.IO |
-| Frontend Development | React.js, Next.js, Tailwind CSS, Bootstrap, shadcn/ui, Zustand, Framer Motion, GSAP |
-| Databases | PostgreSQL, MySQL, MariaDB, MongoDB, Redis, Firebase, Neon |
-| ORMs and Database Drivers | Prisma ORM, Mongoose ODM, MongoDB Native Driver, Go MongoDB Driver |
-| Authentication and Security | JWT, OAuth 2.0, access tokens, refresh tokens, RBAC, bcrypt, Argon2, Helmet.js, CORS, CSRF protection, rate limiting, secure HTTP cookies |
-| Validation and Logging | Zod, Express Validator, Winston |
-| Message Brokers and Queues | RabbitMQ, Apache Kafka, Redis |
-| DevOps and Infrastructure | Docker, Kubernetes, Nginx, GitHub Actions, CI/CD, Linux, WSL, PowerShell |
-| Cloud and Deployment | Vercel, Render, Netlify, Neon, Firebase, Cloudflare Workers, Cloudflare D1 |
-| Testing | Jest, Mocha, Node.js test runner, unittest, bun:test, Insomnia, unit testing, integration testing, API testing |
-| Development Tools | Git, GitHub, GitLab, VS Code, Cursor, Figma, Slack, Postman |
-| Machine Learning and Data Science | XGBoost, scikit-learn, Pandas, NumPy, explainable AI (XAI), feature engineering, model training, model evaluation, fraud detection, class imbalance handling, precision, recall, F1-score, ROC-AUC, PR-AUC |
-| System Design and Architecture | System design, database design, API design, microservices, modular monolith, event-driven architecture, multi-tenant architecture, transaction management, caching, message queues, real-time communication, backend security |
-| Third-Party Integrations | Salesforce, HubSpot, QuickBooks, Google Sheets, Google OAuth, GitHub OAuth, Microsoft OAuth, Open-Meteo, real estate APIs |
-| Project Domains | E-commerce, ERP, CRM, inventory management, business management systems, real estate intelligence, fraud detection, healthcare support systems, real-time communication |
-| Career Focus | Backend Software Engineering, Secure API Development, Database Engineering, System Design, Distributed Systems, Scalable Backend Architecture |
+`JavaScript` `TypeScript` `Python` `Go` `SQL` `HTML5` `CSS3`
+
+### Backend Engineering
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,graphql,socketio&theme=dark" alt="Node.js, Express, FastAPI, GraphQL, Socket.IO" />
+
+`Node.js` `Express.js` `FastAPI` `REST APIs` `GraphQL` `gRPC` `WebSockets`
+
+REST API design, middleware, JWT and OAuth 2.0 flows, RBAC, access and refresh tokens, cookie-based auth, validation, error handling, rate limiting, webhooks, service and repository patterns, multi-tenant architecture.
+
+### Databases and Data
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,mariadb,redis,firebase,prisma&theme=dark" alt="PostgreSQL, MongoDB, MySQL, MariaDB, Redis, Firebase, Prisma" />
+
+`PostgreSQL` `MongoDB` `MySQL` `MariaDB` `Redis` `Firebase` `Neon` `Prisma ORM` `Mongoose`
+
+Relational and NoSQL design, ER modeling, normalization, composite unique constraints, indexing, transactions and ACID, migrations, query optimization, data integrity, multi-tenant database design.
+
+### Frontend Engineering
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,framer&theme=dark" alt="React, Next.js, Tailwind CSS, Bootstrap, Framer Motion" />
+
+`React.js` `Next.js` `Tailwind CSS` `Bootstrap` `shadcn/ui` `Zustand` `Framer Motion` `GSAP`
+
+Responsive design, component-based architecture, state management, API integration, dashboards and authentication interfaces.
+
+### Messaging and Event-Driven Systems
+
+<img src="https://skillicons.dev/icons?i=rabbitmq,kafka&theme=dark" alt="RabbitMQ, Apache Kafka" />
+
+`RabbitMQ` `Apache Kafka` `Redis queues` `message queues` `background jobs` `event-driven architecture`
+
+### DevOps and Cloud
+
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,git,github,gitlab,githubactions,linux,vercel,netlify,powershell&theme=dark" alt="Docker, Kubernetes, Nginx, Git, GitHub, GitLab, GitHub Actions, Linux, Vercel, Netlify, PowerShell" />
+
+`Docker` `Kubernetes` `Nginx` `Git` `GitHub` `GitLab` `GitHub Actions` `CI/CD` `Vercel` `Render` `Netlify` `Neon` `Linux` `Windows` `WSL` `PowerShell`
+
+Containerization, reverse proxy, application deployment, environment management, cloud database hosting, microservices fundamentals.
+
+### Security
+
+`JWT` `OAuth 2.0` `bcrypt` `Helmet.js` `CORS` `CSRF protection` `rate limiting` `RBAC` `password hashing` `secure cookies` `input validation` `SQL injection prevention` `secure backend architecture`
+
+### Testing and Developer Tools
+
+<img src="https://skillicons.dev/icons?i=jest,mocha,postman,vscode,figma,slack&theme=dark" alt="Jest, Mocha, Postman, VS Code, Figma, Slack" />
+
+`Jest` `Mocha` `Postman` `Insomnia` `Winston` `pgAdmin` `VS Code` `Cursor` `Figma` `Slack` `Git` `GitHub` `GitLab`
+
+Unit testing, integration testing, API testing, logging.
+
+### AI and Machine Learning
+
+<img src="https://skillicons.dev/icons?i=python,sklearn&theme=dark" alt="Python, scikit-learn" />
+
+`XGBoost` `scikit-learn` `Pandas` `NumPy` `Explainable AI (XAI)` `graph-based analysis` `feature engineering` `model training and evaluation` `fraud detection` `class imbalance handling` `precision, recall, F1` `ROC-AUC, PR-AUC`
+
+Applied in my graduation research project, TrustGraph.
 
 ---
 
 ## Featured Projects
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [FineFurniture-Site](https://github.com/yemizerfe/FineFurniture-Site) | Production showroom and catalogue site for a family furniture business in Debre Markos | JavaScript · Cloudflare Workers · D1 |
-| [EstatePlus](https://github.com/yemizerfe/EstatePlus) | Real-estate market intelligence platform for Addis Ababa | TypeScript · Node.js · PostgreSQL · Redis |
-| [NexusGuard](https://github.com/yemizerfe/NexusGuard) | Web security testing platform for common vulnerabilities | TypeScript · Python · React |
-| [ceooo](https://github.com/yemizerfe/ceooo) | AI-powered business management platform for executives | TypeScript · Next.js · Node.js |
-| [weCare](https://github.com/yemizerfe/weCare) | Dementia support platform with reminders, caregiver tools and safety features | JavaScript · React · Node.js · MongoDB |
-| [weTalk](https://github.com/yemizerfe/weTalk) | Real-time messaging platform | JavaScript · React · Node.js · WebRTC |
-| [yemisrach-portfolio](https://github.com/yemizerfe/yemisrach-portfolio) | Personal portfolio and project showcase | TypeScript · Next.js |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>CEOOO — AI Business Management Platform</h3>
+      <p>AI-powered business management and executive workspace that centralizes operations, connects external platforms and supports data-driven decisions.</p>
+      <p><strong>Key work:</strong> AI workspace, management dashboards, Salesforce and Google Sheets integration, HubSpot OAuth, QuickBooks integration, secure authentication and data synchronization.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>shadcn/ui</code> <code>Zustand</code> <code>Prisma</code> <code>PostgreSQL</code> <code>OAuth 2.0</code> <code>Framer Motion</code> <code>GSAP</code></p>
+      <p><a href="https://ceooo-git-main-yemizerfes-projects.vercel.app/"><strong>Live</strong></a> &middot; <a href="https://ceooo.onrender.com"><strong>API</strong></a> &middot; <a href="https://github.com/yemizerfe/ceooo"><strong>Source</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>EstatePlus — Real Estate Market Intelligence</h3>
+      <p>Real estate intelligence platform that analyzes the Addis Ababa property market and integrates external property data sources.</p>
+      <p><strong>Key work:</strong> market analytics, property intelligence, trend analysis, property search, exchange rate integration, external data synchronization and database-driven analytics.</p>
+      <p><code>TypeScript</code> <code>Node.js</code> <code>Express.js</code> <code>PostgreSQL</code> <code>Prisma</code> <code>Docker</code> <code>React</code> <code>REST APIs</code></p>
+      <p><a href="https://estateplus-realestate-intelligence.netlify.app/"><strong>Live</strong></a> &middot; <a href="https://estateplus.onrender.com"><strong>API</strong></a> &middot; <a href="https://github.com/yemizerfe/EstatePlus"><strong>Source</strong></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>weCare — Dementia Support Platform</h3>
+      <p>Healthcare support application that helps people living with dementia and their caregivers with routines, reminders, progress tracking and secure memory management.</p>
+      <p><strong>Key work:</strong> patient and caregiver accounts, role-based access, caregiver linking codes, daily routines and reminders, progress tracking, private memory albums, temporary location sharing controlled by the patient and weather integration.</p>
+      <p><code>React</code> <code>Node.js</code> <code>Express.js</code> <code>MongoDB</code> <code>Mongoose</code> <code>Tailwind CSS</code> <code>REST APIs</code></p>
+      <p><a href="https://wecare-dementia-support.netlify.app/"><strong>Live</strong></a> &middot; <a href="https://wecare-mc7p.onrender.com"><strong>API</strong></a> &middot; <a href="https://github.com/yemizerfe/weCare"><strong>Source</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>weTalk — Real-Time Communication Platform</h3>
+      <p>Real-time communication application focused on interactive messaging and reliable client-server communication.</p>
+      <p><strong>Key work:</strong> real-time messaging, interactive communication, responsive interface and WebSocket-based client-server communication.</p>
+      <p><code>React</code> <code>Node.js</code> <code>WebSockets</code> <code>REST APIs</code></p>
+      <p><a href="https://we-talk-bay.vercel.app/"><strong>Live</strong></a> &middot; <a href="https://github.com/yemizerfe/weTalk"><strong>Source</strong></a></p>
+    </td>
+  </tr>
+</table>
 
-**Live:** [Portfolio](https://yemisrach-portfolio.vercel.app) · [NexusGuard](https://nexus-guard-seven.vercel.app) · [ceooo](https://ceooo.vercel.app) · [weTalk](https://we-talk-eight.vercel.app)
+> APIs hosted on Render may take a moment to wake on the first request.
 
 ---
 
-## GitHub Stats
+## Experience
+
+### Backend Software Engineer Intern · ERP Solutions PLC
+
+`March 2026 - May 2026`
+
+- Contributed to the backend of an automotive and car-parts e-commerce platform.
+- Developed RESTful APIs with Node.js and PostgreSQL.
+- Contributed to product management and automotive inventory workflows.
+- Worked with relational database structures.
+- Contributed to 25+ REST API endpoints.
+- Supported more than 10 vehicle categories.
+- Collaborated with a frontend developer to integrate APIs.
+- Worked on backend business logic and data management.
+
+---
+
+## Graduation Research
+
+### TrustGraph — Explainable Graph-Based Fraud Detection
+
+**Design and Development of TrustGraph: An Explainable Graph-Based Approach for Detecting and Investigating Coordinated Fraud in Peer-to-Peer Digital Marketplaces.**
+
+A research and software engineering project focused on detecting coordinated financial fraud with machine learning, graph-based analysis and explainable AI.
+
+- **Research areas:** financial fraud detection, graph-based fraud detection, explainable AI, transaction risk analysis, coordinated fraud investigation, fraud classification and model evaluation.
+- **Datasets:** PaySim, IEEE-CIS Fraud Detection, ULB Credit Card Fraud Detection.
+- **Model:** XGBoost, trained and evaluated on public fraud datasets.
+
+---
+
+## Currently Learning
+
+### SyncFlow — Multi-Tenant Inventory Management System
+
+I am building SyncFlow to strengthen my advanced backend engineering skills with **Node.js, Express.js, TypeScript, PostgreSQL and Prisma ORM**.
+
+Learning areas: multi-tenant architecture, RBAC, inventory management, order processing, database transactions, concurrency control, indexing, advanced SQL, audit logging, idempotency, Redis caching, message queues and scalable backend design.
+
+I am also expanding my database knowledge: advanced PostgreSQL, concurrency, transaction isolation, replication, partitioning, sharding, row-level security, distributed databases and performance optimization.
+
+---
+
+## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yemizerfe&show_icons=true&theme=radical&include_all_commits=true" alt="Yemisrach's GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yemizerfe&layout=compact&theme=radical" alt="Top languages" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=yemizerfe&show_icons=true&include_all_commits=true&count_private=true&title_color=22D3EE&icon_color=38BDF8&text_color=CBD5E1&bg_color=0A192F&border_color=1D4ED8" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yemizerfe&layout=compact&langs_count=8&title_color=22D3EE&text_color=CBD5E1&bg_color=0A192F&border_color=1D4ED8" height="165" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=yemizerfe&theme=radical" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=yemizerfe&background=0A192F&border=1D4ED8&stroke=1D4ED8&ring=22D3EE&fire=38BDF8&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=22D3EE&sideLabels=CBD5E1&dates=94A3B8" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/22D3EE/yemizerfe" width="100%" alt="Contribution chart" />
 </p>
 
 ---
 
-## Contact
+## How I Work
 
-- Email: [yemisrachzerfe021@gmail.com](mailto:yemisrachzerfe021@gmail.com)
-- Portfolio: [yemisrach-portfolio.vercel.app](https://yemisrach-portfolio.vercel.app)
-- LinkedIn: [linkedin.com/in/yemisrach-zerfe-14884a360](https://www.linkedin.com/in/yemisrach-zerfe-14884a360)
-- GitHub: [github.com/yemizerfe](https://github.com/yemizerfe)
+Problem solving · analytical thinking · system design · clean code · technical communication · business understanding · team collaboration · adaptability · continuous learning · research and innovation.
+
+---
+
+## Let's Connect
+
+- **Portfolio:** [yemisrach-portfolio.vercel.app](https://yemisrach-portfolio.vercel.app/)
+- **LinkedIn:** [linkedin.com/in/yemisrach-zerfe-14884a360](https://www.linkedin.com/in/yemisrach-zerfe-14884a360)
+- **Email:** [yemisrachzerfe021@gmail.com](mailto:yemisrachzerfe021@gmail.com)
+- **GitHub:** [github.com/yemizerfe](https://github.com/yemizerfe)
+
+I am open to backend engineering roles, freelance projects and collaboration on products that need reliable APIs, clean databases and business automation.
+
+---
+
+<p align="center">
+  <em>Building secure, scalable systems that turn business needs into reliable software.</em>
+</p>
