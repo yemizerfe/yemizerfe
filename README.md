@@ -23,7 +23,7 @@ I have hands-on experience building RESTful APIs, relational and NoSQL databases
 My primary focus is backend engineering, database architecture, system design, security and scalable application development. I also have frontend experience, so I understand the full software development lifecycle.
 
 - **Location:** Addis Ababa, Ethiopia. Open to remote and on-site roles.
-- **Experience:** Backend Software Engineer Intern at **ERP Solutions PLC** (March - May 2026) and independent product work.
+- **Experience:** Backend Software Engineer Intern at **ERP Solutions PLC** (March - May 2026), freelance project work and independent product work.
 - **Education:** BSc Software Engineering, Debre Markos University. CGPA 3.99/4.00. Graduation 2026.
 - **Open to:** Backend engineering roles, freelance projects and collaboration on real-world products.
 
@@ -49,7 +49,7 @@ REST API design, middleware, JWT and OAuth 2.0 flows, RBAC, access and refresh t
 
 <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,mariadb,redis,firebase,prisma&theme=dark" alt="PostgreSQL, MongoDB, MySQL, MariaDB, Redis, Firebase, Prisma" />
 
-`PostgreSQL` `MongoDB` `MySQL` `MariaDB` `Redis` `Firebase` `Neon` `Prisma ORM` `Mongoose`
+`PostgreSQL` `MongoDB` `MySQL` `MariaDB` `Redis` `Firebase` `Neon` `Cloudflare D1` `Prisma ORM` `Mongoose`
 
 Relational and NoSQL design, ER modeling, normalization, composite unique constraints, indexing, transactions and ACID, migrations, query optimization, data integrity, multi-tenant database design.
 
@@ -69,9 +69,9 @@ Responsive design, component-based architecture, state management, API integrati
 
 ### DevOps and Cloud
 
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,git,github,gitlab,githubactions,linux,vercel,netlify,powershell&theme=dark" alt="Docker, Kubernetes, Nginx, Git, GitHub, GitLab, GitHub Actions, Linux, Vercel, Netlify, PowerShell" />
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,git,github,githubactions,vercel,netlify,powershell&theme=dark" alt="Docker, Kubernetes, Nginx, Git, GitHub, GitHub Actions, Vercel, Netlify, PowerShell" />
 
-`Docker` `Kubernetes` `Nginx` `Git` `GitHub` `GitLab` `GitHub Actions` `CI/CD` `Vercel` `Render` `Netlify` `Neon` `Linux` `Windows` `WSL` `PowerShell`
+`Docker` `Kubernetes` `Nginx` `Git` `GitHub` `GitHub Actions` `CI/CD` `Vercel` `Render` `Netlify` `Cloudflare Workers` `Neon` `Windows` `WSL` `PowerShell`
 
 Containerization, reverse proxy, application deployment, environment management, cloud database hosting, microservices fundamentals.
 
@@ -83,17 +83,9 @@ Containerization, reverse proxy, application deployment, environment management,
 
 <img src="https://skillicons.dev/icons?i=jest,mocha,postman,vscode,figma,slack&theme=dark" alt="Jest, Mocha, Postman, VS Code, Figma, Slack" />
 
-`Jest` `Mocha` `Postman` `Insomnia` `Winston` `pgAdmin` `VS Code` `Cursor` `Figma` `Slack` `Git` `GitHub` `GitLab`
+`Jest` `Mocha` `Postman` `Insomnia` `Winston` `pgAdmin` `VS Code` `Cursor` `Figma` `Slack` `Git` `GitHub`
 
 Unit testing, integration testing, API testing, logging.
-
-### AI and Machine Learning
-
-<img src="https://skillicons.dev/icons?i=python,sklearn&theme=dark" alt="Python, scikit-learn" />
-
-`XGBoost` `scikit-learn` `Pandas` `NumPy` `Explainable AI (XAI)` `graph-based analysis` `feature engineering` `model training and evaluation` `fraud detection` `class imbalance handling` `precision, recall, F1` `ROC-AUC, PR-AUC`
-
-Applied in my graduation project, TrustGraph.
 
 ---
 
@@ -153,19 +145,19 @@ Applied in my graduation project, TrustGraph.
 - Collaborated with a frontend developer to integrate APIs.
 - Worked on backend business logic and data management.
 
----
+### Freelance Project · Fine Furniture, Debre Markos
 
-## Graduation Project
+**Fine Furniture showroom and catalogue website** — [Live site](https://site-17535a427e0a4894b2f0a2a9146961e1.freebuff.page/) &middot; [Source](https://github.com/yemizerfe/FineFurniture-Site)
 
-### TrustGraph — Explainable Graph-Based Fraud Detection
+- Built and deployed the website for a furniture business with three showrooms and an in-house workshop.
+- Built the backend as a single Cloudflare Worker that serves server-rendered HTML with per-route SEO, a JSON API under `/api/*`, `sitemap.xml`, `robots.txt` and static assets.
+- Designed the Cloudflare D1 (SQLite) schema and data layer for the catalogue, customer accounts, saved pieces and comparison lists, with bound SQL values.
+- Added accounts with PBKDF2 password hashing, signed HttpOnly session cookies, same-origin checks on writes, rate limits and a strict Content Security Policy.
+- Added SEO for every route: unique titles, canonicals, Open Graph and Twitter cards, JSON-LD, sitemap and robots.
+- Built the frontend with plain HTML, CSS and JavaScript with no runtime dependencies, responsive WebP images and English and Amharic copy.
+- Wrote unit tests and production checks, and set up GitHub Actions CI to build, check and test on every push.
 
-**Currently working on:** Design and Development of TrustGraph: An Explainable Graph-Based Approach for Detecting and Investigating Coordinated Fraud in Peer-to-Peer Digital Marketplaces.
-
-A research and software engineering project focused on detecting coordinated financial fraud with machine learning, graph-based analysis and explainable AI.
-
-- **Research areas:** financial fraud detection, graph-based fraud detection, explainable AI, transaction risk analysis, coordinated fraud investigation, fraud classification and model evaluation.
-- **Datasets:** PaySim, IEEE-CIS Fraud Detection, ULB Credit Card Fraud Detection.
-- **Model:** XGBoost, trained and evaluated on public fraud datasets.
+`Cloudflare Workers` `Cloudflare D1` `JavaScript` `HTML5` `CSS3` `REST APIs` `PBKDF2` `esbuild` `sharp` `GitHub Actions`
 
 ---
 
@@ -179,7 +171,6 @@ A research and software engineering project focused on detecting coordinated fin
 - Redis caching and message queues
 - Cloud infrastructure and deployment
 - Backend security and secure API design
-- AI and machine learning integration
 
 ---
 
