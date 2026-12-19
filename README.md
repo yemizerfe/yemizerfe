@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Yemisrach Zerfe 👋</h1>
+<h1 align="center">Hi, I'm Yemisrach Zerfe </h1>
 <h3 align="center">Software Engineer · Backend &amp; Distributed Systems · Ethiopia</h3>
 
 <p align="center">
