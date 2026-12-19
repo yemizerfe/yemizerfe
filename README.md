@@ -26,73 +26,43 @@ My main focus is backend software engineering, secure API development, database 
 
 ## Technical Skills
 
-**Programming Languages**
+**Core stack**
 
-JavaScript, TypeScript, Python, SQL, HTML5, CSS3
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=fff)
+![Express.js](https://img.shields.io/badge/Express.js-000000?logo=express&logoColor=fff)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=fff)
+![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=000)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=next.js&logoColor=fff)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=fff)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=fff)
+![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=fff)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=fff)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=fff)
 
-**Backend Development**
-
-Node.js, Express.js, FastAPI, REST APIs, GraphQL, gRPC, WebSockets, Socket.IO
-
-**Frontend Development**
-
-React.js, Next.js, Tailwind CSS, Bootstrap, shadcn/ui, Zustand, Framer Motion, GSAP
-
-**Databases**
-
-PostgreSQL, MongoDB, MySQL, MariaDB, Redis, Firebase, Neon
-
-**ORMs and ODMs**
-
-Prisma ORM, Mongoose ODM, MongoDB Native Driver, Go MongoDB Driver
-
-**Authentication and Security**
-
-JWT, OAuth 2.0, access tokens, refresh tokens, RBAC, bcrypt, Helmet.js, CORS, CSRF protection, rate limiting, secure HTTP cookies, Argon2
-
-**Validation and Logging**
-
-Zod, Express Validator, Winston
-
-**Message Brokers and Queues**
-
-RabbitMQ, Apache Kafka, Redis
-
-**DevOps and Infrastructure**
-
-Docker, Kubernetes, Nginx, GitHub Actions, CI/CD, Linux, WSL, PowerShell
-
-**Cloud and Deployment**
-
-Vercel, Render, Netlify, Neon, Firebase, Cloudflare Workers, D1
-
-**Testing**
-
-Jest, Mocha, Node.js test runner, unittest, bun:test, Insomnia, unit testing, integration testing, API testing
-
-**Development Tools**
-
-Git, GitHub, GitLab, VS Code, Cursor, Figma, Slack, Postman
-
-**Machine Learning and Data Science**
-
-XGBoost, scikit-learn, Pandas, NumPy, explainable AI (XAI), feature engineering, model training, model evaluation, fraud detection, class imbalance handling, precision, recall, F1-score, ROC-AUC, PR-AUC
-
-**System Design and Architecture**
-
-System design, database design, API design, microservices, modular monolith, event-driven architecture, multi-tenant architecture, transaction management, caching, message queues, real-time communication, backend security
-
-**Third-Party Integrations**
-
-Salesforce, HubSpot, QuickBooks, Google Sheets, Google OAuth, GitHub OAuth, Microsoft OAuth, Open-Meteo, real estate APIs
-
-**Project Domains**
-
-E-commerce, ERP, CRM, inventory management, business management systems, real estate intelligence, fraud detection, healthcare support systems, real-time communication
-
-**Career Focus**
-
-Backend Software Engineering, Secure API Development, Database Engineering, System Design, Distributed Systems and Scalable Backend Architecture
+| Category | Technologies |
+| --- | --- |
+| Programming Languages | JavaScript, TypeScript, Python, SQL, HTML5, CSS3 |
+| Backend Development | Node.js, Express.js, FastAPI, REST APIs, GraphQL, gRPC, WebSockets, Socket.IO |
+| Frontend Development | React.js, Next.js, Tailwind CSS, Bootstrap, shadcn/ui, Zustand, Framer Motion, GSAP |
+| Databases | PostgreSQL, MySQL, MariaDB, MongoDB, Redis, Firebase, Neon |
+| ORMs and Database Drivers | Prisma ORM, Mongoose ODM, MongoDB Native Driver, Go MongoDB Driver |
+| Authentication and Security | JWT, OAuth 2.0, access tokens, refresh tokens, RBAC, bcrypt, Argon2, Helmet.js, CORS, CSRF protection, rate limiting, secure HTTP cookies |
+| Validation and Logging | Zod, Express Validator, Winston |
+| Message Brokers and Queues | RabbitMQ, Apache Kafka, Redis |
+| DevOps and Infrastructure | Docker, Kubernetes, Nginx, GitHub Actions, CI/CD, Linux, WSL, PowerShell |
+| Cloud and Deployment | Vercel, Render, Netlify, Neon, Firebase, Cloudflare Workers, Cloudflare D1 |
+| Testing | Jest, Mocha, Node.js test runner, unittest, bun:test, Insomnia, unit testing, integration testing, API testing |
+| Development Tools | Git, GitHub, GitLab, VS Code, Cursor, Figma, Slack, Postman |
+| Machine Learning and Data Science | XGBoost, scikit-learn, Pandas, NumPy, explainable AI (XAI), feature engineering, model training, model evaluation, fraud detection, class imbalance handling, precision, recall, F1-score, ROC-AUC, PR-AUC |
+| System Design and Architecture | System design, database design, API design, microservices, modular monolith, event-driven architecture, multi-tenant architecture, transaction management, caching, message queues, real-time communication, backend security |
+| Third-Party Integrations | Salesforce, HubSpot, QuickBooks, Google Sheets, Google OAuth, GitHub OAuth, Microsoft OAuth, Open-Meteo, real estate APIs |
+| Project Domains | E-commerce, ERP, CRM, inventory management, business management systems, real estate intelligence, fraud detection, healthcare support systems, real-time communication |
+| Career Focus | Backend Software Engineering, Secure API Development, Database Engineering, System Design, Distributed Systems, Scalable Backend Architecture |
 
 ---
 
