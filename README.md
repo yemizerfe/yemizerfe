@@ -93,7 +93,7 @@ Unit testing, integration testing, API testing, logging.
 
 `XGBoost` `scikit-learn` `Pandas` `NumPy` `Explainable AI (XAI)` `graph-based analysis` `feature engineering` `model training and evaluation` `fraud detection` `class imbalance handling` `precision, recall, F1` `ROC-AUC, PR-AUC`
 
-Applied in my graduation research project, TrustGraph.
+Applied in my graduation project, TrustGraph.
 
 ---
 
@@ -155,11 +155,11 @@ Applied in my graduation research project, TrustGraph.
 
 ---
 
-## Graduation Research
+## Graduation Project
 
 ### TrustGraph — Explainable Graph-Based Fraud Detection
 
-**Design and Development of TrustGraph: An Explainable Graph-Based Approach for Detecting and Investigating Coordinated Fraud in Peer-to-Peer Digital Marketplaces.**
+**Currently working on:** Design and Development of TrustGraph: An Explainable Graph-Based Approach for Detecting and Investigating Coordinated Fraud in Peer-to-Peer Digital Marketplaces.
 
 A research and software engineering project focused on detecting coordinated financial fraud with machine learning, graph-based analysis and explainable AI.
 
@@ -171,13 +171,15 @@ A research and software engineering project focused on detecting coordinated fin
 
 ## Currently Learning
 
-### SyncFlow — Multi-Tenant Inventory Management System
-
-I am building SyncFlow to strengthen my advanced backend engineering skills with **Node.js, Express.js, TypeScript, PostgreSQL and Prisma ORM**.
-
-Learning areas: multi-tenant architecture, RBAC, inventory management, order processing, database transactions, concurrency control, indexing, advanced SQL, audit logging, idempotency, Redis caching, message queues and scalable backend design.
-
-I am also expanding my database knowledge: advanced PostgreSQL, concurrency, transaction isolation, replication, partitioning, sharding, row-level security, distributed databases and performance optimization.
+- Distributed systems
+- System design and scalable backend architecture
+- Database engineering: transactions, indexing, concurrency and query optimization
+- Advanced PostgreSQL: transaction isolation, replication, partitioning, sharding and row-level security
+- Event-driven architecture and microservices
+- Redis caching and message queues
+- Cloud infrastructure and deployment
+- Backend security and secure API design
+- AI and machine learning integration
 
 ---
 
