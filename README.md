@@ -147,7 +147,7 @@ Unit testing, integration testing, API testing, logging.
 
 ### Freelance Project · Fine Furniture, Debre Markos
 
-**Fine Furniture showroom and catalogue website** — [Live site](https://site-17535a427e0a4894b2f0a2a9146961e1.freebuff.page/) &middot; [Source](https://github.com/yemizerfe/FineFurniture-Site)
+**Fine Furniture showroom and catalogue website** — [Live site](https://www.finefurniture.net.et/) &middot; [Source](https://github.com/yemizerfe/FineFurniture-Site)
 
 - Built and deployed the website for a furniture business with three showrooms and an in-house workshop.
 - Built the backend that serves server-rendered HTML with per-route SEO, a JSON API under `/api/*`, `sitemap.xml`, `robots.txt` and static assets.
