@@ -20,11 +20,11 @@ I am a **Backend Software Engineer** focused on designing and building secure, s
 
 I have hands-on experience building RESTful APIs, relational and NoSQL databases, authentication systems, real-time applications, business integrations, e-commerce platforms and AI-powered business solutions. I enjoy understanding how complex systems work, solving challenging engineering problems and turning business requirements into reliable software.
 
-My primary focus is backend engineering, database architecture, system design, security and scalable application development. I also have frontend experience, so I understand the full software development lifecycle.
+My primary focus is backend engineering, database architecture, system design, security and scalable application development. I also have frontend experience (supporting), so I understand the full software development lifecycle.
 
 - **Location:** Addis Ababa, Ethiopia. Open to remote and on-site roles.
 - **Experience:** Backend Software Engineer Intern at **ERP Solutions PLC** (March - May 2026), freelance project work and independent product work.
-- **Education:** BSc Software Engineering, Debre Markos University. CGPA 3.99/4.00. Graduation 2026.
+- **Education:** BSc Software Engineering, Debre Markos University. CGPA 3.99/4.00. Graduation 2027.
 - **Open to:** Backend engineering roles, freelance projects and collaboration on real-world products.
 
 ---
@@ -53,7 +53,7 @@ REST API design, middleware, JWT and OAuth 2.0 flows, RBAC, access and refresh t
 
 Relational and NoSQL design, ER modeling, normalization, composite unique constraints, indexing, transactions and ACID, migrations, query optimization, data integrity, multi-tenant database design.
 
-### Frontend Engineering
+### Frontend Engineering (supporting)
 
 <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,framer&theme=dark" alt="React, Next.js, Tailwind CSS, Bootstrap, Framer Motion" />
 
@@ -158,6 +158,55 @@ Unit testing, integration testing, API testing, logging.
 - Wrote unit tests and production checks, and set up GitHub Actions CI to build, check and test on every push.
 
 `Cloudflare Workers` `Cloudflare D1` `JavaScript` `HTML5` `CSS3` `REST APIs` `PBKDF2` `esbuild` `sharp` `GitHub Actions`
+
+---
+
+## Organizations
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>ERP Solutions PLC</h3>
+      <p><strong>Backend Software Engineer Intern</strong><br/><sub>March 2026 - May 2026</sub></p>
+      <p>Automotive and car-parts e-commerce platform: REST APIs, product management and inventory workflows.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>Debre Markos University</h3>
+      <p><strong>BSc Software Engineering</strong><br/><sub>Graduating 2027</sub></p>
+      <p>CGPA 3.99 / 4.00. Focus on backend engineering, databases and system design.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>Fine Furniture</h3>
+      <p><strong>Freelance Backend Engineer</strong><br/><sub>Debre Markos, Ethiopia</sub></p>
+      <p>Showroom and catalogue website built on Cloudflare Workers and D1.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Achievements
+
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <h3>3.99 / 4.00</h3>
+      <sub>CGPA &middot; BSc Software Engineering</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>25+</h3>
+      <sub>REST API endpoints shipped at ERP Solutions PLC</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>7</h3>
+      <sub>Deployed projects with live links</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>CI on every push</h3>
+      <sub>GitHub Actions build and tests on every project</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
