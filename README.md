@@ -106,14 +106,14 @@ Applied in my graduation research project, TrustGraph.
       <p>AI-powered business management and executive workspace that centralizes operations, connects external platforms and supports data-driven decisions.</p>
       <p><strong>Key work:</strong> AI workspace, management dashboards, Salesforce and Google Sheets integration, HubSpot OAuth, QuickBooks integration, secure authentication and data synchronization.</p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>shadcn/ui</code> <code>Zustand</code> <code>Prisma</code> <code>PostgreSQL</code> <code>OAuth 2.0</code> <code>Framer Motion</code> <code>GSAP</code></p>
-      <p><a href="https://ceooo-git-main-yemizerfes-projects.vercel.app/"><strong>Live</strong></a> &middot; <a href="https://ceooo.onrender.com"><strong>API</strong></a> &middot; <a href="https://github.com/yemizerfe/ceooo"><strong>Source</strong></a></p>
+      <p><a href="https://ceooo-git-main-yemizerfes-projects.vercel.app/"><strong>Live</strong></a> &middot; <a href="https://ceooo.onrender.com/health"><strong>API</strong></a> &middot; <a href="https://github.com/yemizerfe/ceooo"><strong>Source</strong></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>EstatePlus — Real Estate Market Intelligence</h3>
       <p>Real estate intelligence platform that analyzes the Addis Ababa property market and integrates external property data sources.</p>
       <p><strong>Key work:</strong> market analytics, property intelligence, trend analysis, property search, exchange rate integration, external data synchronization and database-driven analytics.</p>
       <p><code>TypeScript</code> <code>Node.js</code> <code>Express.js</code> <code>PostgreSQL</code> <code>Prisma</code> <code>Docker</code> <code>React</code> <code>REST APIs</code></p>
-      <p><a href="https://estateplus-realestate-intelligence.netlify.app/"><strong>Live</strong></a> &middot; <a href="https://estateplus.onrender.com"><strong>API</strong></a> &middot; <a href="https://github.com/yemizerfe/EstatePlus"><strong>Source</strong></a></p>
+      <p><a href="https://estateplus-realestate-intelligence.netlify.app/"><strong>Live</strong></a> &middot; <a href="https://estateplus.onrender.com/health"><strong>API</strong></a> &middot; <a href="https://github.com/yemizerfe/EstatePlus"><strong>Source</strong></a></p>
     </td>
   </tr>
   <tr>
@@ -134,7 +134,7 @@ Applied in my graduation research project, TrustGraph.
   </tr>
 </table>
 
-> APIs hosted on Render may take a moment to wake on the first request.
+> APIs on Render sleep when idle, so the first request can take up to a minute. The API links open the health check.
 
 ---
 
