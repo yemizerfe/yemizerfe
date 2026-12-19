@@ -35,7 +35,7 @@ I am a **Backend Software Engineer** focused on designing and building secure, s
 
 **Frontend (supporting):** React.js, Next.js, Tailwind CSS, shadcn/ui, Zustand, Framer Motion
 
-**DevOps & Cloud:** Docker, Kubernetes, Nginx, GitHub Actions, Vercel, Render, Netlify, Cloudflare Workers, D1
+**DevOps & Cloud:** Docker, Kubernetes, Nginx, GitHub Actions, Vercel, Render, Netlify
 
 **Security & Testing:** JWT, OAuth 2.0, RBAC, bcrypt, Helmet.js, Mocha, Postman
 
@@ -50,7 +50,7 @@ I am a **Backend Software Engineer** focused on designing and building secure, s
 | **weCare** | Dementia support platform for patients & caregivers | React, Node.js, MongoDB, Mongoose | [Live](https://wecare-dementia-support.netlify.app/) · [API](https://wecare-mc7p.onrender.com) · [Source](https://github.com/yemizerfe/weCare) |
 | **weTalk** | Real-time 1:1 chat with presence & calls | React, Node.js, WebSockets | [Live](https://we-talk-bay.vercel.app/) · [Source](https://github.com/yemizerfe/weTalk) |
 | **NexusGuard** | Web security testing platform | — | [Source](https://github.com/yemizerfe/NexusGuard) |
-| **Fine Furniture** | Showroom & catalogue (Cloudflare Workers + D1) | Cloudflare Workers, D1, JS | [Live](https://site-17535a427e0a4894b2f0a2a9146961e1.freebuff.page/) · [Source](https://github.com/yemizerfe/FineFurniture-Site) |
+| **Fine Furniture** | Showroom & catalogue website | JavaScript | [Live](https://site-17535a427e0a4894b2f0a2a9146961e1.freebuff.page/) · [Source](https://github.com/yemizerfe/FineFurniture-Site) |
 
 > APIs on Render sleep when idle, so the first request can take up to a minute.
 
@@ -65,26 +65,9 @@ I am a **Backend Software Engineer** focused on designing and building secure, s
 - Supported 10+ vehicle categories; collaborated with a frontend developer on API integration.
 
 ### Freelance Backend Engineer · Fine Furniture, Debre Markos
-- Built and deployed a showroom & catalogue site on Cloudflare Workers + D1.
-- Implemented PBKDF2 auth, signed HttpOnly sessions, rate limits, strict CSP and per-route SEO.
+- Built and deployed a showroom & catalogue website.
+- Implemented signed HttpOnly sessions, rate limits, strict CSP and per-route SEO.
 - Set up GitHub Actions CI to build, check and test on every push.
-
----
-
-## Organizations
-
-| ERP Solutions PLC | Debre Markos University | Fine Furniture |
-|---|---|---|
-| Backend SE Intern · Mar-May 2026 | BSc Software Engineering · CGPA 3.99/4.00 · Grad 2027 | Freelance Backend Engineer |
-
----
-
-## Achievements
-
-- **3.99 / 4.00** CGPA · BSc Software Engineering
-- **25+** REST API endpoints shipped at ERP Solutions PLC
-- **7** deployed projects with live links
-- **CI on every push** · GitHub Actions build and tests on every project
 
 ---
 
