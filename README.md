@@ -186,8 +186,8 @@ A research and software engineering project focused on detecting coordinated fin
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yemizerfe&show_icons=true&include_all_commits=true&count_private=true&title_color=22D3EE&icon_color=38BDF8&text_color=CBD5E1&bg_color=0A192F&border_color=1D4ED8" height="165" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yemizerfe&layout=compact&langs_count=8&title_color=22D3EE&text_color=CBD5E1&bg_color=0A192F&border_color=1D4ED8" height="165" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=yemizerfe&show_icons=true&title_color=22D3EE&icon_color=38BDF8&text_color=CBD5E1&bg_color=0A192F&border_color=1D4ED8&cache_seconds=86400" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yemizerfe&layout=compact&langs_count=8&title_color=22D3EE&text_color=CBD5E1&bg_color=0A192F&border_color=1D4ED8&cache_seconds=86400" height="165" alt="Top languages" />
 </p>
 
 <p align="center">
