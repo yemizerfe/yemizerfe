@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,50:1D4ED8,100:22D3EE&height=160&section=header&text=Yemisrach%20Zerfe&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Backend%20Software%20Engineer&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Yemisrach Zerfe - Backend Software Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,50:1D4ED8,100:22D3EE&height=200&section=header&text=Yemisrach%20Zerfe&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=Backend%20Software%20Engineer&descAlignY=58&descSize=20&animation=fadeIn" width="100%" alt="Yemisrach Zerfe - Backend Software Engineer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=22D3EE&center=true&vCenter=true&width=600&lines=Backend+Software+Engineer;API+%26+Database+Engineering;Building+Scalable+Systems;AI-Powered+Business+Solutions;Secure+Software+Architecture" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=22D3EE&center=true&vCenter=true&width=650&lines=Backend+Software+Engineer;API+%26+Database+Engineering;Building+Scalable+Systems;AI-Powered+Business+Solutions;Secure+Software+Architecture;Always+Learning+%26+Building" alt="Typing animation" />
 
 <p>
   <a href="https://yemisrach-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0A192F?style=for-the-badge&logo=vercel&logoColor=22D3EE" alt="Portfolio" /></a>
@@ -16,7 +16,11 @@
 
 ## About Me
 
-I am a **Backend Software Engineer** focused on designing and building secure, scalable, reliable and maintainable backend systems. I build RESTful APIs, relational and NoSQL databases, authentication systems, real-time apps, business integrations, e-commerce platforms and AI-powered solutions.
+I am a **Backend Software Engineer** focused on designing and building secure, scalable, reliable and maintainable backend systems.
+
+I have hands-on experience building RESTful APIs, relational and NoSQL databases, authentication systems, real-time applications, business integrations, e-commerce platforms and AI-powered business solutions. I enjoy understanding how complex systems work, solving challenging engineering problems and turning business requirements into reliable software.
+
+My primary focus is backend engineering, database architecture, system design, security and scalable application development. I also have frontend experience (supporting), so I understand the full software development lifecycle.
 
 - **Location:** Addis Ababa, Ethiopia. Open to remote and on-site roles.
 - **Experience:** Backend Software Engineer Intern at **ERP Solutions PLC** (March - May 2026), freelance project work and independent product work.
@@ -27,66 +31,169 @@ I am a **Backend Software Engineer** focused on designing and building secure, s
 
 ## Tech Stack
 
-**Languages:** JavaScript, TypeScript, Python, SQL, HTML5, CSS3
+### Languages
 
-**Backend:** Node.js, Express.js, FastAPI, REST APIs, GraphQL, WebSockets, gRPC
+<img src="https://skillicons.dev/icons?i=js,ts,python,html,css&theme=dark" alt="JavaScript, TypeScript, Python, HTML5, CSS3" />
 
-**Databases:** PostgreSQL, MongoDB, MySQL, MariaDB, Redis, Prisma, Mongoose
+`JavaScript` `TypeScript` `Python` `SQL` `HTML5` `CSS3`
 
-**Frontend (supporting):** React.js, Next.js, Tailwind CSS, shadcn/ui, Zustand, Framer Motion
+### Backend Engineering
 
-**DevOps & Cloud:** Docker, Kubernetes, Nginx, GitHub Actions, Vercel, Render, Netlify
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,graphql,socketio&theme=dark" alt="Node.js, Express, FastAPI, GraphQL, Socket.IO" />
 
-**Security & Testing:** JWT, OAuth 2.0, RBAC, bcrypt, Helmet.js, Mocha, Postman
+`Node.js` `Express.js` `FastAPI` `REST APIs` `GraphQL` `gRPC` `WebSockets`
+
+REST API design, middleware, JWT and OAuth 2.0 flows, RBAC, access and refresh tokens, cookie-based auth, validation, error handling, rate limiting, webhooks, service and repository patterns, multi-tenant architecture.
+
+### Databases and Data
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,mariadb,redis,firebase,prisma&theme=dark" alt="PostgreSQL, MongoDB, MySQL, MariaDB, Redis, Firebase, Prisma" />
+
+`PostgreSQL` `MongoDB` `MySQL` `MariaDB` `Redis` `Firebase` `Prisma ORM` `Mongoose`
+
+Relational and NoSQL design, ER modeling, normalization, composite unique constraints, indexing, transactions and ACID, migrations, query optimization, data integrity, multi-tenant database design.
+
+### Frontend Engineering (supporting)
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,framer&theme=dark" alt="React, Next.js, Tailwind CSS, Bootstrap, Framer Motion" />
+
+`React.js` `Next.js` `Tailwind CSS` `Bootstrap` `shadcn/ui` `Zustand` `Framer Motion` `GSAP`
+
+Responsive design, component-based architecture, state management, API integration, dashboards and authentication interfaces.
+
+### Messaging and Background Jobs
+
+<img src="https://skillicons.dev/icons?i=rabbitmq,kafka&theme=dark" alt="RabbitMQ, Kafka" />
+
+`RabbitMQ` `Kafka` `Redis queues` `background jobs`
+
+### DevOps and Cloud
+
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,git,github,githubactions,vercel,netlify&theme=dark" alt="Docker, Kubernetes, Nginx, Git, GitHub, GitHub Actions, Vercel, Netlify" />
+
+`Docker` `Kubernetes` `Nginx` `Git` `GitHub` `GitHub Actions` `CI/CD` `Vercel` `Render` `Netlify`
+
+Containerization, reverse proxy, application deployment, environment management, cloud database hosting, microservices fundamentals.
+
+### Security
+
+`JWT` `OAuth 2.0` `bcrypt` `Helmet.js` `CORS` `CSRF protection` `rate limiting` `RBAC` `password hashing` `secure cookies` `input validation` `SQL injection prevention` `secure backend architecture`
+
+### Testing and Developer Tools
+
+<img src="https://skillicons.dev/icons?i=mocha,postman,slack&theme=dark" alt="Mocha, Postman, Slack" />
+
+`Mocha` `Postman` `Insomnia` `Winston` `Slack` `Git` `GitHub`
+
+Unit testing, integration testing, API testing, logging.
 
 ---
 
 ## Featured Projects
 
-| Project | Description | Stack | Links |
-|---|---|---|---|
-| **CEOOO** | AI business management & executive workspace | Next.js, Prisma, PostgreSQL, OAuth 2.0 | [Live](https://ceooo-git-main-yemizerfes-projects.vercel.app/) · [API](https://ceooo.onrender.com/health) · [Source](https://github.com/yemizerfe/ceooo) |
-| **EstatePlus** | Real estate market intelligence (Addis Ababa) | Node.js, Express, PostgreSQL, Prisma | [Live](https://estateplus-realestate-intelligence.netlify.app/) · [API](https://estateplus.onrender.com/health) · [Source](https://github.com/yemizerfe/EstatePlus) |
-| **weCare** | Dementia support platform for patients & caregivers | React, Node.js, MongoDB, Mongoose | [Live](https://wecare-dementia-support.netlify.app/) · [API](https://wecare-mc7p.onrender.com) · [Source](https://github.com/yemizerfe/weCare) |
-| **weTalk** | Real-time 1:1 chat with presence & calls | React, Node.js, WebSockets | [Live](https://we-talk-bay.vercel.app/) · [Source](https://github.com/yemizerfe/weTalk) |
-| **NexusGuard** | Web security testing platform | — | [Source](https://github.com/yemizerfe/NexusGuard) |
-| **Fine Furniture** | Showroom & catalogue website | JavaScript | [Live](https://site-17535a427e0a4894b2f0a2a9146961e1.freebuff.page/) · [Source](https://github.com/yemizerfe/FineFurniture-Site) |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>CEOOO — AI Business Management Platform</h3>
+      <p>AI-powered business management and executive workspace that centralizes operations, connects external platforms and supports data-driven decisions.</p>
+      <p><strong>Key work:</strong> AI workspace, management dashboards, Salesforce and Google Sheets integration, HubSpot OAuth, QuickBooks integration, secure authentication and data synchronization.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>shadcn/ui</code> <code>Zustand</code> <code>Prisma</code> <code>PostgreSQL</code> <code>OAuth 2.0</code> <code>Framer Motion</code> <code>GSAP</code></p>
+      <p><a href="https://ceooo-git-main-yemizerfes-projects.vercel.app/"><strong>Live</strong></a> &middot; <a href="https://ceooo.onrender.com/health"><strong>API</strong></a> &middot; <a href="https://github.com/yemizerfe/ceooo"><strong>Source</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>EstatePlus — Real Estate Market Intelligence</h3>
+      <p>Real estate intelligence platform that analyzes the Addis Ababa property market and integrates external property data sources.</p>
+      <p><strong>Key work:</strong> market analytics, property intelligence, trend analysis, property search, exchange rate integration, external data synchronization and database-driven analytics.</p>
+      <p><code>TypeScript</code> <code>Node.js</code> <code>Express.js</code> <code>PostgreSQL</code> <code>Prisma</code> <code>Docker</code> <code>React</code> <code>REST APIs</code></p>
+      <p><a href="https://estateplus-realestate-intelligence.netlify.app/"><strong>Live</strong></a> &middot; <a href="https://estateplus.onrender.com/health"><strong>API</strong></a> &middot; <a href="https://github.com/yemizerfe/EstatePlus"><strong>Source</strong></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>weCare — Dementia Support Platform</h3>
+      <p>Healthcare support application that helps people living with dementia and their caregivers with routines, reminders, progress tracking and secure memory management.</p>
+      <p><strong>Key work:</strong> patient and caregiver accounts, role-based access, caregiver linking codes, daily routines and reminders, progress tracking, private memory albums, temporary location sharing controlled by the patient and weather integration.</p>
+      <p><code>React</code> <code>Node.js</code> <code>Express.js</code> <code>MongoDB</code> <code>Mongoose</code> <code>Tailwind CSS</code> <code>REST APIs</code></p>
+      <p><a href="https://wecare-dementia-support.netlify.app/"><strong>Live</strong></a> &middot; <a href="https://wecare-mc7p.onrender.com"><strong>API</strong></a> &middot; <a href="https://github.com/yemizerfe/weCare"><strong>Source</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>weTalk — Real-Time Communication Platform</h3>
+      <p>Real-time communication application focused on interactive messaging and reliable client-server communication.</p>
+      <p><strong>Key work:</strong> real-time messaging, interactive communication, responsive interface and WebSocket-based client-server communication.</p>
+      <p><code>React</code> <code>Node.js</code> <code>WebSockets</code> <code>REST APIs</code></p>
+      <p><a href="https://we-talk-bay.vercel.app/"><strong>Live</strong></a> &middot; <a href="https://github.com/yemizerfe/weTalk"><strong>Source</strong></a></p>
+    </td>
+  </tr>
+</table>
 
-> APIs on Render sleep when idle, so the first request can take up to a minute.
+> APIs on Render sleep when idle, so the first request can take up to a minute. The API links open the health check.
 
 ---
 
 ## Experience
 
 ### Backend Software Engineer Intern · ERP Solutions PLC
-`March 2026 - May 2026`
-- Shipped 25+ REST API endpoints for an automotive e-commerce platform.
-- Worked with Node.js, PostgreSQL, product management and inventory workflows.
-- Supported 10+ vehicle categories; collaborated with a frontend developer on API integration.
 
-### Freelance Backend Engineer · Fine Furniture, Debre Markos
-- Built and deployed a showroom & catalogue website.
-- Implemented signed HttpOnly sessions, rate limits, strict CSP and per-route SEO.
-- Set up GitHub Actions CI to build, check and test on every push.
+`March 2026 - May 2026`
+
+- Contributed to the backend of an automotive and car-parts e-commerce platform.
+- Developed RESTful APIs with Node.js and PostgreSQL.
+- Contributed to product management and automotive inventory workflows.
+- Worked with relational database structures.
+- Contributed to 25+ REST API endpoints.
+- Supported more than 10 vehicle categories.
+- Collaborated with a frontend developer to integrate APIs.
+- Worked on backend business logic and data management.
+
+### Freelance Project · Fine Furniture, Debre Markos
+
+**Fine Furniture showroom and catalogue website** — [Live site](https://site-17535a427e0a4894b2f0a2a9146961e1.freebuff.page/) &middot; [Source](https://github.com/yemizerfe/FineFurniture-Site)
+
+- Built and deployed the website for a furniture business with three showrooms and an in-house workshop.
+- Built the backend that serves server-rendered HTML with per-route SEO, a JSON API under `/api/*`, `sitemap.xml`, `robots.txt` and static assets.
+- Designed the SQLite schema and data layer for the catalogue, customer accounts, saved pieces and comparison lists, with bound SQL values.
+- Added accounts with password hashing, signed HttpOnly session cookies, same-origin checks on writes, rate limits and a strict Content Security Policy.
+- Added SEO for every route: unique titles, canonicals, Open Graph and Twitter cards, JSON-LD, sitemap and robots.
+- Built the frontend with plain HTML, CSS and JavaScript with no runtime dependencies, responsive WebP images and English and Amharic copy.
+- Wrote unit tests and production checks, and set up GitHub Actions CI to build, check and test on every push.
+
+`JavaScript` `HTML5` `CSS3` `REST APIs` `esbuild` `GitHub Actions`
 
 ---
 
 ## Currently Learning
 
-Distributed systems · System design · PostgreSQL (transactions, indexing, replication) · Microservices · Redis caching · Backend security
+- Distributed systems
+- System design and scalable backend architecture
+- Database engineering: transactions, indexing, concurrency and query optimization
+- Advanced PostgreSQL: transaction isolation, replication, partitioning, sharding and row-level security
+- Microservices
+- Redis caching
+- Cloud infrastructure and deployment
+- Backend security and secure API design
 
 ---
 
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yemizerfe&show_icons=true&title_color=22D3EE&icon_color=38BDF8&text_color=CBD5E1&bg_color=0A192F&border_color=1D4ED8&cache_seconds=86400" height="150" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yemizerfe&layout=compact&langs_count=8&title_color=22D3EE&text_color=CBD5E1&bg_color=0A192F&border_color=1D4ED8&cache_seconds=86400" height="150" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=yemizerfe&show_icons=true&title_color=22D3EE&icon_color=38BDF8&text_color=CBD5E1&bg_color=0A192F&border_color=1D4ED8&cache_seconds=86400" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yemizerfe&layout=compact&langs_count=8&title_color=22D3EE&text_color=CBD5E1&bg_color=0A192F&border_color=1D4ED8&cache_seconds=86400" height="165" alt="Top languages" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=yemizerfe&background=0A192F&border=1D4ED8&stroke=1D4ED8&ring=22D3EE&fire=38BDF8&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=22D3EE&sideLabels=CBD5E1&dates=94A3B8" alt="GitHub streak" />
 </p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/22D3EE/yemizerfe" width="100%" alt="Contribution chart" />
+</p>
+
+---
+
+## How I Work
+
+Problem solving · analytical thinking · system design · clean code · technical communication · business understanding · team collaboration · adaptability · continuous learning · research and innovation.
 
 ---
 
@@ -97,4 +204,10 @@ Distributed systems · System design · PostgreSQL (transactions, indexing, repl
 - **Email:** [yemisrachzerfe021@gmail.com](mailto:yemisrachzerfe021@gmail.com)
 - **GitHub:** [github.com/yemizerfe](https://github.com/yemizerfe)
 
-<p align="center"><em>Building secure, scalable systems that turn business needs into reliable software.</em></p>
+I am open to backend engineering roles, freelance projects and collaboration on products that need reliable APIs, clean databases and business automation.
+
+---
+
+<p align="center">
+  <em>Building secure, scalable systems that turn business needs into reliable software.</em>
+</p>
