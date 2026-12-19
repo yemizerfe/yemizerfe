@@ -2,7 +2,9 @@
 
 # Yemisrach Zerfe
 
-**Software Engineer · Backend & Distributed Systems · Ethiopia**
+**Backend Software Engineer · Secure APIs · Databases · Distributed Systems**
+
+Debre Markos, Ethiopia
 
 [Portfolio](https://yemisrach-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/yemisrach-zerfe-14884a360) · [Email](mailto:yemisrachzerfe021@gmail.com)
 
@@ -14,7 +16,7 @@
 
 I am a final-year Software Engineering student at Debre Markos University. I build complete web applications end to end: data modelling, authentication, REST APIs, tests and deployment.
 
-I work mostly with TypeScript, Node.js, React/Next.js and PostgreSQL. I care about clean code, clear documentation, automated checks and reliable releases. I am currently sharpening my skills in distributed systems and system design.
+My main focus is backend software engineering, secure API development, database engineering, system design, distributed systems and scalable backend architecture. I care about clean code, clear documentation, automated checks and reliable releases.
 
 - Based in Ethiopia, open to remote and on-site roles
 - Open to backend and full-stack opportunities
@@ -22,40 +24,75 @@ I work mostly with TypeScript, Node.js, React/Next.js and PostgreSQL. I care abo
 
 ---
 
-## Tech Stack
+## Technical Skills
 
-**Languages**
+**Programming Languages**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)
-![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=fff)
+JavaScript, TypeScript, Python, SQL, HTML5, CSS3
 
-**Frontend**
+**Backend Development**
 
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=000)
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=next.js&logoColor=fff)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?logo=tailwindcss&logoColor=fff)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=fff)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=fff)
+Node.js, Express.js, FastAPI, REST APIs, GraphQL, gRPC, WebSockets, Socket.IO
 
-**Backend & Data**
+**Frontend Development**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=fff)
-![Express.js](https://img.shields.io/badge/Express.js-000000?logo=express&logoColor=fff)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=fff)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=fff)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=fff)
-![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=fff)
+React.js, Next.js, Tailwind CSS, Bootstrap, shadcn/ui, Zustand, Framer Motion, GSAP
 
-**DevOps & Tools**
+**Databases**
 
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff)
-![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=fff)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=fff)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=fff)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=fff)
+PostgreSQL, MongoDB, MySQL, MariaDB, Redis, Firebase, Neon
+
+**ORMs and ODMs**
+
+Prisma ORM, Mongoose ODM, MongoDB Native Driver, Go MongoDB Driver
+
+**Authentication and Security**
+
+JWT, OAuth 2.0, access tokens, refresh tokens, RBAC, bcrypt, Helmet.js, CORS, CSRF protection, rate limiting, secure HTTP cookies, Argon2
+
+**Validation and Logging**
+
+Zod, Express Validator, Winston
+
+**Message Brokers and Queues**
+
+RabbitMQ, Apache Kafka, Redis
+
+**DevOps and Infrastructure**
+
+Docker, Kubernetes, Nginx, GitHub Actions, CI/CD, Linux, WSL, PowerShell
+
+**Cloud and Deployment**
+
+Vercel, Render, Netlify, Neon, Firebase, Cloudflare Workers, D1
+
+**Testing**
+
+Jest, Mocha, Node.js test runner, unittest, bun:test, Insomnia, unit testing, integration testing, API testing
+
+**Development Tools**
+
+Git, GitHub, GitLab, VS Code, Cursor, Figma, Slack, Postman
+
+**Machine Learning and Data Science**
+
+XGBoost, scikit-learn, Pandas, NumPy, explainable AI (XAI), feature engineering, model training, model evaluation, fraud detection, class imbalance handling, precision, recall, F1-score, ROC-AUC, PR-AUC
+
+**System Design and Architecture**
+
+System design, database design, API design, microservices, modular monolith, event-driven architecture, multi-tenant architecture, transaction management, caching, message queues, real-time communication, backend security
+
+**Third-Party Integrations**
+
+Salesforce, HubSpot, QuickBooks, Google Sheets, Google OAuth, GitHub OAuth, Microsoft OAuth, Open-Meteo, real estate APIs
+
+**Project Domains**
+
+E-commerce, ERP, CRM, inventory management, business management systems, real estate intelligence, fraud detection, healthcare support systems, real-time communication
+
+**Career Focus**
+
+Backend Software Engineering, Secure API Development, Database Engineering, System Design, Distributed Systems and Scalable Backend Architecture
 
 ---
 
