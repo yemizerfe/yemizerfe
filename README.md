@@ -33,9 +33,9 @@ My primary focus is backend engineering, database architecture, system design, s
 
 ### Languages
 
-<img src="https://skillicons.dev/icons?i=js,ts,python,go,html,css&theme=dark" alt="JavaScript, TypeScript, Python, Go, HTML5, CSS3" />
+<img src="https://skillicons.dev/icons?i=js,ts,python,html,css&theme=dark" alt="JavaScript, TypeScript, Python, HTML5, CSS3" />
 
-`JavaScript` `TypeScript` `Python` `Go` `SQL` `HTML5` `CSS3`
+`JavaScript` `TypeScript` `Python` `SQL` `HTML5` `CSS3`
 
 ### Backend Engineering
 
@@ -49,7 +49,7 @@ REST API design, middleware, JWT and OAuth 2.0 flows, RBAC, access and refresh t
 
 <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,mariadb,redis,firebase,prisma&theme=dark" alt="PostgreSQL, MongoDB, MySQL, MariaDB, Redis, Firebase, Prisma" />
 
-`PostgreSQL` `MongoDB` `MySQL` `MariaDB` `Redis` `Firebase` `Neon` `Cloudflare D1` `Prisma ORM` `Mongoose`
+`PostgreSQL` `MongoDB` `MySQL` `MariaDB` `Redis` `Firebase` `Prisma ORM` `Mongoose`
 
 Relational and NoSQL design, ER modeling, normalization, composite unique constraints, indexing, transactions and ACID, migrations, query optimization, data integrity, multi-tenant database design.
 
@@ -61,17 +61,17 @@ Relational and NoSQL design, ER modeling, normalization, composite unique constr
 
 Responsive design, component-based architecture, state management, API integration, dashboards and authentication interfaces.
 
-### Messaging and Event-Driven Systems
+### Messaging and Background Jobs
 
-<img src="https://skillicons.dev/icons?i=rabbitmq,kafka&theme=dark" alt="RabbitMQ, Apache Kafka" />
+<img src="https://skillicons.dev/icons?i=rabbitmq,kafka&theme=dark" alt="RabbitMQ, Kafka" />
 
-`RabbitMQ` `Apache Kafka` `Redis queues` `message queues` `background jobs` `event-driven architecture`
+`RabbitMQ` `Kafka` `Redis queues` `background jobs`
 
 ### DevOps and Cloud
 
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,git,github,githubactions,vercel,netlify,powershell&theme=dark" alt="Docker, Kubernetes, Nginx, Git, GitHub, GitHub Actions, Vercel, Netlify, PowerShell" />
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,git,github,githubactions,vercel,netlify&theme=dark" alt="Docker, Kubernetes, Nginx, Git, GitHub, GitHub Actions, Vercel, Netlify" />
 
-`Docker` `Kubernetes` `Nginx` `Git` `GitHub` `GitHub Actions` `CI/CD` `Vercel` `Render` `Netlify` `Cloudflare Workers` `Neon` `Windows` `WSL` `PowerShell`
+`Docker` `Kubernetes` `Nginx` `Git` `GitHub` `GitHub Actions` `CI/CD` `Vercel` `Render` `Netlify`
 
 Containerization, reverse proxy, application deployment, environment management, cloud database hosting, microservices fundamentals.
 
@@ -81,9 +81,9 @@ Containerization, reverse proxy, application deployment, environment management,
 
 ### Testing and Developer Tools
 
-<img src="https://skillicons.dev/icons?i=jest,mocha,postman,vscode,figma,slack&theme=dark" alt="Jest, Mocha, Postman, VS Code, Figma, Slack" />
+<img src="https://skillicons.dev/icons?i=jest,mocha,postman,slack&theme=dark" alt="Jest, Mocha, Postman, Slack" />
 
-`Jest` `Mocha` `Postman` `Insomnia` `Winston` `pgAdmin` `VS Code` `Cursor` `Figma` `Slack` `Git` `GitHub`
+`Jest` `Mocha` `Postman` `Insomnia` `Winston` `Slack` `Git` `GitHub`
 
 Unit testing, integration testing, API testing, logging.
 
@@ -167,8 +167,8 @@ Unit testing, integration testing, API testing, logging.
 - System design and scalable backend architecture
 - Database engineering: transactions, indexing, concurrency and query optimization
 - Advanced PostgreSQL: transaction isolation, replication, partitioning, sharding and row-level security
-- Event-driven architecture and microservices
-- Redis caching and message queues
+- Microservices
+- Redis caching
 - Cloud infrastructure and deployment
 - Backend security and secure API design
 
